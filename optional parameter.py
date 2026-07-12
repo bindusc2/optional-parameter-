@@ -7,3 +7,4 @@ class Human:
          print(f"{self.name} is walking")
 s = Human("Swathi", 20)
 print(s.salary)
+s.walk()
